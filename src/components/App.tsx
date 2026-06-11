@@ -62,3 +62,22 @@
 // }
 
 // export default App;
+
+import{browserRouter,Routes,Route, BrowserRouter}from'react-router-dom';
+import Home from "./components/Home";
+import About from "./components/About";
+import contact from "./components/contact.tsx";
+
+function App() {
+  return (
+    <BrowserRouter>
+    <Routes>
+        <Route path='/Home'element={<Home/>} />
+        <Route path='/about'element={<About/>} />
+        <Route path='/contact'element={<contact/>} />
+    </Routes>
+    </BrowserRouter>
+  );
+}
+
+export default App;
