@@ -10,12 +10,12 @@
 // export default About;
 
 import axios from "axios";
-import { error } from "console";
-import React, { useEffect, useState } from "react";
+// import { error } from "console";
+import { useEffect, useState } from "react";
 
 function About() {
 
-  const{user,setUsers} = useState([]);
+  const{user,setUsers} = useState<any[]>([]);
 
 useEffect (() => {
   axios.get('https://jsonplaceholder.typicode.com/users')
